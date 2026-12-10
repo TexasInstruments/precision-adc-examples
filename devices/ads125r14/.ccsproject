@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<?ccsproject version="1.0"?>
+<projectOptions>
+	<ccsVariant value="50:Theia-based"/>
+	<ccsVersion value="71.0.1"/>
+	<deviceFamily value="TMS470"/>
+	<connection value="common/targetdb/connections/TIXDS110_Connection.xml"/>
+	<executableActions value=""/>
+	<createSlaveProjects value=""/>
+	<ignoreDefaultDeviceSettings value="true"/>
+	<ignoreDefaultCCSSettings value="true"/>
+	<templateProperties value="id=empty_LP_MSPM33C321A_nortos_ticlang.projectspec.ADS125R14-Example,buildProfile=release,isHybrid=true"/>
+	<activeTargetConfiguration value="targetConfigs/MSPM33C321A.ccxml"/>
+	<isTargetConfigurationManual value="false"/>
+	<sourceLookupPath value="${COM_TI_MSPM33_SDK_INSTALL_DIR}/source/ti/driverlib"/>
+	<origin value="C:\ti\mspm33_sdk_1_05_00_12\examples\nortos\LP_MSPM33C321A\driverlib\empty\ticlang\empty_LP_MSPM33C321A_nortos_ticlang.projectspec"/>
+	<filesToOpen value="README.md,empty.syscfg"/>
+</projectOptions>
